@@ -9,7 +9,7 @@
     "lint:fix": "solhint 'contracts/**/*.sol' --fix",
     "format": "prettier --write .",
     "coverage": "npx hardhat coverage",
-    "start-localhost": "node init && npx hardhat node",
+    "start-localhost": "node initiate && npx hardhat node",
     "test-fund": "npx hardhat run scripts/fund.js --network localhost",
     "test-withdraw": "npx hardhat run scripts/withdraw.js --network localhost",
     "test-fundMe-storage": "npx hardhat run scripts/exampleScript/fundMeStorage.js --network localhost"
